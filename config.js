@@ -13,7 +13,7 @@ var layout_rows = 3;
 var aURL = [
   ["f3de21", "WX SATS", "satellite.js"],
   
-  ["2196F3", "WX STATION 1", "https://www.wunderground.com/dashboard/pws/KMANORTO9", "1.0"],
+  ["2196F3", "WX STATION 1", "https://www.wunderground.com/weather/us/ma/norton/41.99,-71.17", "1.0"],
   [
     "2196F3",
     "WX STATION 2",
@@ -29,18 +29,19 @@ var aURL = [
   ],
   ["2196F3", "WATCH/WARN", "https://www.weather.gov/", "1"],
 
-["2196F3", "HAMCLOCK", "http://192.168.1.46:8081/live.html", "1"],
+["2196F3", "HAMCLOCK", "http://192.168.1.81:8081/live.html", "1"],
 
 ["2196F3", "LIVE QUAKES", "https://stationview.raspberryshake.org/#/?net=AM&sta=R75B1&lat=41.99099&lon=288.83499&zoom=7.000", "1"],
 
-      ["2196F3", "TIMELAPSE", "HTTPS://IPTIMELAPSE.COM/WEBCAMS/NORTON/INTRADAY_NORTON.MP4", "1"],
+      ["2196F3", "TIMELAPSE", "https://iptimelapse.com/webcams/norton/Intraday_norton.mp4", "1"],
 
 ["2196F3", "SWL", "https://www.short-wave.info/index.php?language=english", "1"],
 
 
 ["2196F3", "HYDROMET", "https://HYDROMET.WEEBLY.COM", "1"],
-  
-["2196F3", "FORECAST", "https://forecast.weather.gov/MapClick.php?x=192&y=157&site=box&zmx=&zmy=&map_x=192&map_y=157", "1"],
+
+["2196F3", "LOCAL FCST", "https://forecast.weather.gov/MapClick.php?x=193&y=156&site=box&zmx=&zmy=&map_x=193&map_y=156", "1"],
+ 
   [
     "2196F3",
     "RADAR",
@@ -84,21 +85,24 @@ var aURL = [
     "1",
     "R",
   ],
-[
+ [
         "2196F3",
     "SPACE WX",
-    "https://www.spaceweather.com/",
-    "1",
-    "R",
+    " https://www.spaceweather.com/",
+      "1",
+        "R",
+
   ],
-[
+ [
         "2196F3",
-    "HAMDASH",
+    "HAMDASH",      
     "https://hamdash.com/satellites",
-    "1",
-    "R",
+      "1",
+        "R",
+
   ],
   
+ 
 ];
 
 // Dashboard items
@@ -109,18 +113,19 @@ var aURL = [
 // but you can replace the titles and the images with anything you want.
 var aIMG = [
   [["Radar CONUS", "Radar Small"], "https://radar.weather.gov/ridge/standard/CONUS-LARGE_loop.gif", "https://radar.weather.gov/ridge/standard/CONUS_loop.gif"],
- [
-    "WEST SKY",
-    "https://iptimelapse.com/webcams/norton/westcam.jpg",
-  ],  
-  [
+[
+    "24-HR SURFACE",
+    "https://ocean.weather.gov/shtml/A_24hrsfc.gif",
+  ],
+  
+[
     "LOCAL RADAR (inverted)",
     "invert|https://radar.weather.gov/ridge/standard/KBOX_loop.gif",
   ],
-  [
-    "CRITTER CAM",
-    "https://iptimelapse.com/webcams/norton/snowcam.jpg",
-  ],
+    [
+    "24-HR 500 MB",
+    "https://ocean.weather.gov/shtml/A_24hr500.gif",
+],
   [
     "SATELLITE CANADA",
     "https://cdn.star.nesdis.noaa.gov/GOES16/GLM/SECTOR/can/EXTENT3/GOES16-CAN-EXTENT3-1125x560.gif",
@@ -139,8 +144,8 @@ var aIMG = [
   ],
   ["SUNLIGHT", "https://www.timeanddate.com/scripts/sunmap.php?obj=sunmap&iso=now"],
   [
-    "LIVE LOGAN AIRPORT",
-    "iframe|https://globe.adsbexchange.com/?airport=BOS",
+    "LAST 2-HR TIMELAPSE -- EAST",
+    "https://iptimelapse.com/webcams/norton/Intraday_norton.mp4",
   ],
   ["LIVE SUN", "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0193.jpg"],
   ["LIVE HF PROPAGATION",
@@ -149,7 +154,7 @@ var aIMG = [
 
 // Image rotation intervals in milliseconds per tile - If the line below is commented, all tiles will be rotated every 30000 milliseconds (30s)
 var tileDelay = [
-  11200,10000,11000,10100,
+  11200,10000,11000,40100,
   10200,10500,10300,10600,
   10400,10700,10900,10800
 ];
