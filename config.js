@@ -112,14 +112,14 @@ var aURL = [
 // You can't add more items because there are only 12 placeholders on the dashboard
 // but you can replace the titles and the images with anything you want.
 var aIMG = [
-  [["Radar CONUS", "Radar Small"], "https://radar.weather.gov/ridge/standard/CONUS-LARGE_loop.gif", "https://radar.weather.gov/ridge/standard/CONUS_loop.gif"],
+  [["NWS Radar CONUS", "NWS RADAR MOSAIC"], "https://radar.weather.gov/ridge/standard/CONUS-LARGE_loop.gif", "https://radar.weather.gov/ridge/standard/CONUS_loop.gif"],
 [
     "24-HR SURFACE",
     "https://ocean.weather.gov/shtml/A_24hrsfc.gif",
   ],
   
 [
-    "LOCAL RADAR (inverted)",
+    "NWS NE RADAR (inverted)",
     "invert|https://radar.weather.gov/ridge/standard/KBOX_loop.gif",
   ],
     [
@@ -127,12 +127,12 @@ var aIMG = [
     "https://ocean.weather.gov/shtml/A_24hr500.gif",
 ],
   [
-    "SATELLITE CANADA",
-    "https://cdn.star.nesdis.noaa.gov/GOES16/GLM/SECTOR/can/EXTENT3/GOES16-CAN-EXTENT3-1125x560.gif",
+    "GOES-19 CLOUD PHYSICS",
+    "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/ne/DayNightCloudMicroCombo/GOES19-NE-DayNightCloudMicroCombo-600x600.gif",
   ],
   [
-    "SATELLITE NORTHEAST",
-    "https://cdn.star.nesdis.noaa.gov/GOES16/GLM/SECTOR/ne/EXTENT3/GOES16-NE-EXTENT3-600x600.gif",
+    "GOES-19 NORTHEAST",
+    "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/ne/GEOCOLOR/GOES19-NE-GEOCOLOR-600x600.gif",
   ],
   [
     "LIGHTNING",
