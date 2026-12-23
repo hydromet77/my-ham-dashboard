@@ -142,14 +142,14 @@ var aIMG = [
     "MOONLIGHT",
     "https://www.timeanddate.com/scripts/sunmap.php?obj=moon&iso=now",
   ],
-  ["SUNLIGHT", "https://www.timeanddate.com/scripts/sunmap.php?obj=sunmap&iso=now"],
+  ["GOES-19 EAST", "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/GOES19-CONUS-GEOCOLOR-625x375.gif"],
   [
     "LAST 2-HR TIMELAPSE -- EAST",
     "https://iptimelapse.com/webcams/norton/Intraday_norton.mp4",
   ],
   ["LIVE SUN", "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0193.jpg"],
-  ["LIVE HF PROPAGATION",
-    "https://www.hamqsl.com/solar101vhf.php"],
+  ["SUNLIGHT",
+    "https://www.timeanddate.com/scripts/sunmap.php?obj=sunmap&iso=now"],
 ];
 
 // Image rotation intervals in milliseconds per tile - If the line below is commented, all tiles will be rotated every 30000 milliseconds (30s)
