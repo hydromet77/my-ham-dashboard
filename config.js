@@ -13,11 +13,11 @@ var layout_rows = 3;
 var aURL = [
   ["f3de21", "WX SATS", "satellite.js"],
   
-  ["2196F3", "WX STATION 1", "https://www.wunderground.com/weather/us/ma/norton/41.99,-71.17", "1.0"],
+  ["2196F3", "ALL-TIME GW", "https://iptimelapse.com/waterlevel/norton/groundwater/waterlevel_all.png", "1.0"],
   [
     "2196F3",
-    "WX STATION 2",
-    "https://www.wunderground.com/dashboard/pws/KMANORTO48",
+    "7-DAY GW",
+    "https://iptimelapse.com/waterlevel/norton/groundwater/waterlevel_7day.png",
     "1",
   ],
   ["2196F3", "AIR QUALITY", "https://www.airgradient.com/map?zoom=12&long=-71.16&lat=42.00&meas=rco2&wind_layer=false&map_theme=light&org=ag&embedded=false", "1"],
